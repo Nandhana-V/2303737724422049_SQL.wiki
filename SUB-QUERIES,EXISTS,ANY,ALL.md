@@ -1,3 +1,4 @@
+
 SELECT Name 
 FROM Pharmacists 
 WHERE PharmacyID = (SELECT PharmacyID FROM Pharmacies WHERE PharmacyName = 'City Pharmacy');
@@ -5,7 +6,7 @@ WHERE PharmacyID = (SELECT PharmacyID FROM Pharmacies WHERE PharmacyName = 'City
 
 ![Screenshot 2024-11-04 190255](https://github.com/user-attachments/assets/4853279a-04bf-4a31-8209-cdbe58bd0f7b)
 
-
+# EXISTS
 SELECT 
     CASE 
         WHEN EXISTS (SELECT * FROM Pharmacists WHERE PharmacyID = (SELECT PharmacyID FROM Pharmacies WHERE PharmacyName = 'Health Plus Pharmacy')) 
