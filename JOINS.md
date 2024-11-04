@@ -1,3 +1,4 @@
+# INNER JOIN
 SELECT * FROM Pharmacies;
 SELECT 
     p.PharmacistID, 
@@ -11,7 +12,7 @@ INNER JOIN
 
 ![Screenshot 2024-11-04 185328](https://github.com/user-attachments/assets/7221824b-326d-4e10-8072-58c74446bc96)
 
-
+#LEFT JOIN
 SELECT 
     p.PharmacistID, 
     p.Name AS PharmacistName, 
@@ -25,7 +26,7 @@ LEFT JOIN
 ![Screenshot 2024-11-04 185244](https://github.com/user-attachments/assets/4e911406-20c8-41a0-b09f-18a57f71f58f)
 
 
-
+#CROSS JOIN
 SELECT 
     p.PharmacistID, 
     p.Name AS PharmacistName, 
