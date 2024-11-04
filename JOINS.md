@@ -26,7 +26,7 @@ LEFT JOIN
 ![Screenshot 2024-11-04 185244](https://github.com/user-attachments/assets/4e911406-20c8-41a0-b09f-18a57f71f58f)
 
 
-#CROSS JOIN
+### CROSS JOIN
 SELECT 
     p.PharmacistID, 
     p.Name AS PharmacistName, 
